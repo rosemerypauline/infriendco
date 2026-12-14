@@ -266,6 +266,32 @@ main { width: 100%; flex: 1 0 auto; }
 .site-footer { border-top: 1px solid var(--line-soft); }
 .site-footer p { max-width: var(--maxw); margin: 0 auto; padding: 56px 24px; text-align: center; font-size: 14px; line-height: 1.5; color: var(--foot); }
 
+/* Safety */
+.safety { max-width: 860px; }
+.safety-lead { margin-top: 28px; font-size: 20px; line-height: 1.65; color: var(--muted); }
+.safety-jump { margin-top: 32px; display: flex; flex-wrap: wrap; gap: 10px; }
+.safety-jump a { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 16px; border: 1.5px solid var(--fg); border-radius: 999px; color: var(--fg); font-size: 14px; font-weight: 500; text-decoration: none; }
+.safety-jump a:hover { background: var(--fg); color: #000; }
+.safety-section { margin-top: 56px; padding-top: 32px; border-top: 1px solid var(--line); scroll-margin-top: 24px; }
+.safety-section h2 { font-size: clamp(24px, 3.4vw, 36px); font-weight: 800; letter-spacing: -0.01em; text-transform: uppercase; }
+.safety-section h3 { margin: 32px 0 0; font-size: 18px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; }
+.safety-section p { margin-top: 16px; font-size: 18px; line-height: 1.65; color: var(--muted); }
+.safety-section ul, .safety-section ol { margin: 20px 0 0; padding-left: 22px; display: flex; flex-direction: column; gap: 12px; font-size: 18px; line-height: 1.6; color: var(--muted); }
+.safety-section strong { color: var(--fg); font-weight: 600; }
+.safety-section a, .footer-links a { color: var(--fg); text-underline-offset: 4px; }
+.safety-urgent { padding: 32px; border: 2px solid var(--fg); border-radius: 28px; }
+.safety-updated { margin-top: 56px; font-size: 15px; color: var(--foot); }
+.site-footer .footer-links { padding-bottom: 0; }
+.site-footer .footer-links + p { padding-top: 16px; }
+
+/* Maintenance */
+.maintenance { max-width: 760px; }
+.maintenance-lead { margin-top: 28px; font-size: 20px; line-height: 1.65; color: var(--muted); }
+.maintenance-lead a, .maintenance-help a { color: var(--fg); text-underline-offset: 4px; }
+.maintenance-help { margin-top: 56px; padding: 32px; border: 2px solid var(--fg); border-radius: 28px; }
+.maintenance-help h2 { font-size: clamp(22px, 3vw, 30px); font-weight: 800; text-transform: uppercase; }
+.maintenance-help p { margin-top: 14px; font-size: 18px; line-height: 1.6; color: var(--muted); }
+
 /* Phones */
 @media (max-width: 640px) {
   .nav { width: 100%; gap: 0; }
@@ -275,6 +301,8 @@ main { width: 100%; flex: 1 0 auto; }
   .wrap { padding-top: 40px; padding-bottom: 64px; }
   .why-wrap { padding-top: 24px; }
   .cloud { zoom: 0.66; margin-top: 40px; }
+  .safety-urgent { padding: 24px; }
+  .safety-section ul, .safety-section ol, .safety-section p { font-size: 16px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
