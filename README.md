@@ -30,7 +30,7 @@ The home page has three buttons under the description. Each opens in a new tab. 
 
 | Platform | Link |
 | --- | --- |
-| Discord | [discord.gg/rB4pFfyVn](https://discord.gg/rB4pFfyVn) |
+| Discord | 
 | Spotify | [Infriendco playlist](https://open.spotify.com/playlist/25Pw00giPHf5aFEG1TahXD?si=83368e5ad04d47f9) |
 | Instagram | [instagram.com/infriendco](https://www.instagram.com/infriendco/) (the address is built from the @infriendco handle) |
 
